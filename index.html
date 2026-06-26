@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Ideas — Claude Code Project Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="prompt">~/vibe-ideas $<span class="cursor">_</span></div>
+      <h1>VIBE IDEAS</h1>
+      <p class="subtitle">Weekend projects to build with Claude Code</p>
+    </header>
+
+    <main>
+      <div class="card" id="card">
+        <div class="card-meta-top">
+          <span class="card-number" id="idea-index">01</span>
+          <span class="card-total">/ 12</span>
+        </div>
+        <h2 id="idea-title"></h2>
+        <p id="idea-desc"></p>
+        <div class="tags">
+          <span class="tag" id="idea-time"></span>
+          <span class="tag" id="idea-stack"></span>
+        </div>
+      </div>
+
+      <button class="btn-next" id="next-btn" aria-label="Generate next idea">
+        <span class="btn-label">NEXT IDEA</span>
+        <span class="btn-arrow">→</span>
+      </button>
+
+      <footer class="footnote">
+        <div class="footnote-label">// github profile objection</div>
+        <div id="objection-text" class="objection-text"></div>
+        <button class="see-all-btn" id="see-all-btn">see all 10 objections →</button>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-label="All GitHub objections">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="prompt-sm">// why you need a github profile</span>
+        <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="modal-list"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
